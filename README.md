@@ -3,7 +3,7 @@
 
 # skillscope
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![dependencies-0](https://img.shields.io/badge/dependencies-0-brightgreen)](pyproject.toml) [![network-none](https://img.shields.io/badge/network-none-blue)](docs/WHY-NOW.md) [![tests-25%20passing](https://img.shields.io/badge/tests-25%20passing-brightgreen)](tests/) [![license-MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [English →](README.en.md)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![dependencies-0](https://img.shields.io/badge/dependencies-0-brightgreen)](pyproject.toml) [![network-none](https://img.shields.io/badge/network-none-blue)](docs/WHY-NOW.md) [![tests-25%20passing](https://img.shields.io/badge/tests-25%20passing-brightgreen)](tests/) [![license-MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [English →](README.en.md) [![M8ven Score](https://m8ven.ai/badge/mcp/yunloong-y-skillscope-1mtacw?v=9e646d7d1c4984420880ce3897e77776)](https://m8ven.ai/mcp/yunloong-y-skillscope-1mtacw?s=readme)
 
 ## 你的 Agent 没变笨。是它的上下文窗口被 Skill 吃满了。
 
